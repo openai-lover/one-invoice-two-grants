@@ -1,0 +1,124 @@
+1
+00:00:00,000 --> 00:00:04,000
+An accounting agent loses the
+reply to a payment request.
+
+2
+00:00:04,000 --> 00:00:08,000
+The payment permission changed,
+but the invoice stayed the same.
+
+3
+00:00:08,000 --> 00:00:13,000
+With a new grant, reusing the same
+key can start another payment.
+
+4
+00:00:13,000 --> 00:00:18,000
+Our local ledger blocks the retry
+against the original invoice.
+
+5
+00:00:18,000 --> 00:00:23,000
+The NEAR Intents SDK checks one
+receipt against the agreed terms.
+
+6
+00:00:23,000 --> 00:00:27,000
+A test recipient signs a fresh
+challenge for that operation.
+
+7
+00:00:27,000 --> 00:00:34,000
+After both checks, the simulated
+payment closes without another call.
+
+8
+00:00:34,000 --> 00:00:40,000
+Invoice C has the same amount
+but a different reference.
+
+9
+00:00:40,000 --> 00:00:45,000
+It enters review while the
+original invoice stays closed.
+
+10
+00:00:45,000 --> 00:00:51,000
+Take away the receipt and the
+ledger still blocks another call.
+
+11
+00:00:51,000 --> 00:00:57,000
+Can the recipient now tell whether
+the original payment settled?
+
+12
+00:00:57,000 --> 00:01:02,000
+The invoice stays open until
+a matching receipt arrives.
+
+13
+00:01:02,000 --> 00:01:08,000
+We tested twenty workers across
+two grants and one database.
+
+14
+00:01:08,000 --> 00:01:13,000
+Only one reservation survived, even
+after the simulated interruption.
+
+15
+00:01:13,000 --> 00:01:19,000
+The hosted token catalog responded
+to all five public reads.
+
+16
+00:01:19,000 --> 00:01:24,000
+The withdrawal and the receipt
+are synthetic in this test.
+
+17
+00:01:24,000 --> 00:01:30,000
+The verifier checks a separate
+local checkpoint and a test log.
+
+18
+00:01:30,000 --> 00:01:37,000
+Now change only the reference
+that the recipient expects.
+
+19
+00:01:37,000 --> 00:01:44,000
+The receipt no longer matches,
+so the invoice stays open.
+
+20
+00:01:44,000 --> 00:01:50,000
+A missing proof also leaves
+the payment waiting for review.
+
+21
+00:01:50,000 --> 00:01:55,000
+The recipient can check one item
+without opening other invoices.
+
+22
+00:01:55,000 --> 00:02:00,000
+A payout on BNB Smart
+Chain can still be public.
+
+23
+00:02:00,000 --> 00:02:05,000
+Restoring the original evidence
+closes the simulated invoice again.
+
+24
+00:02:05,000 --> 00:02:10,000
+The count of new payment
+calls still reads zero.
+
+25
+00:02:10,000 --> 00:02:15,000
+Replay the handoff and check
+which receipt closes invoice A.

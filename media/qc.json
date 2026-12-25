@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "fullDecode": true,
+    "expectedDuration": true,
+    "expectedFrames": true,
+    "hd": true,
+    "h264": true,
+    "chrominance": true,
+    "fps": true,
+    "fastStart": true,
+    "srtMatchesTimeline": true,
+    "noBlackIntervals": true,
+    "audioLevel": true
+  },
+  "duration": 135,
+  "frameCount": 4050,
+  "frameRate": "30/1",
+  "sizeBytes": 5429025,
+  "video": "h264",
+  "pixelFormat": "yuv420p",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "audio": {
+    "codec": "aac",
+    "duration": "135.000000",
+    "peak": "-9.0 dB",
+    "silentIntervals": [
+      "silence_start: 33.3543",
+      "silence_end: 35.4825 | silence_duration: 2.12821",
+      "silence_start: 44.4217",
+      "silence_end: 46.5148 | silence_duration: 2.09308",
+      "silence_start: 56.33",
+      "silence_end: 57.347 | silence_duration: 1.01698",
+      "silence_start: 72.4642",
+      "silence_end: 73.7428 | silence_duration: 1.27858",
+      "silence_start: 89.4759",
+      "silence_end: 92.7252 | silence_duration: 3.24935",
+      "silence_start: 96.4445",
+      "silence_end: 99.5058 | silence_duration: 3.06131",
+      "silence_start: 103.506",
+      "silence_end: 105.533 | silence_duration: 2.0275"
+    ]
+  },
+  "blackIntervals": [],
+  "cues": 25,
+  "reviewFrames": [
+    "review/003s.jpg",
+    "review/020s.jpg",
+    "review/041s.jpg",
+    "review/057s.jpg",
+    "review/075s.jpg",
+    "review/096s.jpg",
+    "review/109s.jpg",
+    "review/134s.jpg"
+  ],
+  "scope": "Full stream decode, timestamp and format checks. Inspect review frames for content and caption alignment."
+}

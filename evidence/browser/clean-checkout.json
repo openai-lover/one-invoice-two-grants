@@ -1,0 +1,60 @@
+{
+  "slug": "one-invoice-two-grants",
+  "revision": "4f932bfbbe699713e0e74710550fbc6575c7bad8",
+  "start": "2026-12-25T10:37:22.092Z",
+  "node": "v25.9.0",
+  "packageLock": "6b10bd3d17a38bf58e8ae6c09738d95cd7f133dff4647015db1973e03d637e53",
+  "commands": [
+    {
+      "name": "npm ci --offline --ignore-scripts --no-fund --no-audit",
+      "ok": true,
+      "ms": 1208
+    },
+    {
+      "name": "npm run typecheck",
+      "ok": true,
+      "ms": 1644
+    },
+    {
+      "name": "npm run lint",
+      "ok": true,
+      "ms": 1117
+    },
+    {
+      "name": "npm test",
+      "ok": true,
+      "ms": 966,
+      "results": [
+        "ℹ tests 15",
+        "ℹ pass 15",
+        "ℹ fail 0",
+        "ℹ skipped 0"
+      ]
+    },
+    {
+      "name": "npm run verify:case",
+      "ok": true,
+      "ms": 774
+    },
+    {
+      "name": "npm run build",
+      "ok": true,
+      "ms": 2943
+    }
+  ],
+  "distChecks": [
+    {
+      "file": "dist/assets/index-DyjU-pgq.js",
+      "same": true
+    },
+    {
+      "file": "dist/assets/index-FQdwOlNc.css",
+      "same": true
+    },
+    {
+      "file": "dist/index.html",
+      "same": true
+    }
+  ],
+  "end": "2026-12-25T10:37:30.743Z"
+}
