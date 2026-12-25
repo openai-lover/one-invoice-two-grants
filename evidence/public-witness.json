@@ -1,0 +1,116 @@
+{
+  "scope": "Public witness and hash-tile reads. Synthetic receipt isolation test. No transfer or authenticated operation.",
+  "at": "2026-12-25T11:10:10.635Z",
+  "sdk": "0.9.8",
+  "pin": {
+    "origin": "api.agentsonintents.com/log",
+    "log": "https://log.agentsonintents.com/",
+    "witnessKey": "598165a18b588f504e159c0e2573d73983ae22bf15cf80d36902276d63a11101"
+  },
+  "api": "https://api.agentsonintents.com",
+  "reads": [
+    {
+      "label": "Public token catalog",
+      "time": "2026-12-25T11:10:10.639Z",
+      "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+      "chain": "bsc",
+      "decimals": 18,
+      "symbol": "USDC",
+      "atomic42": true,
+      "ok": true,
+      "ms": 1491
+    },
+    {
+      "label": "SDK nonce-bound witness signature verification",
+      "time": "2026-12-25T11:10:12.130Z",
+      "size": "20955",
+      "root": "b867989f1dd283973f2cdabd067a2300518094b288e3562b3be455adf6077a54",
+      "origin": "api.agentsonintents.com/log",
+      "ok": true,
+      "ms": 789
+    },
+    {
+      "label": "SDK public hash tile read",
+      "time": "2026-12-25T11:10:12.919Z",
+      "path": "tile/0/000",
+      "length": 8192,
+      "sha256": "2e9f8e2dbe52bce96a30faf6d86ec05473b9e398e05994c927bb70f5a03f933f",
+      "ok": true,
+      "ms": 545
+    },
+    {
+      "label": "Reconcile public hash tiles to the witnessed tree root",
+      "time": "2026-12-25T11:10:13.463Z",
+      "paths": [
+        {
+          "path": "tile/1/000.p/81",
+          "length": 2592,
+          "sha256": "a00dc312bdf3662c87cfcd581d2dcdcdb070a010a984fcf39b1555872a7658bd"
+        },
+        {
+          "path": "tile/0/081.p/219",
+          "length": 7008,
+          "sha256": "a0f352b062cf5d438332cc23b22a9245f25af8c68e399c7ac53317c005e68d50"
+        }
+      ],
+      "recomputed": "b867989f1dd283973f2cdabd067a2300518094b288e3562b3be455adf6077a54",
+      "matchesWitness": true,
+      "ok": true,
+      "ms": 994
+    }
+  ],
+  "controls": [
+    {
+      "label": "Synthetic terms and synthetic checkpoint",
+      "accepted": true,
+      "reason": "",
+      "passed": true
+    },
+    {
+      "label": "Synthetic mismatch in recipient",
+      "accepted": false,
+      "reason": "the payment's recipient is not the expected one",
+      "passed": true
+    },
+    {
+      "label": "Synthetic mismatch in asset",
+      "accepted": false,
+      "reason": "the payment's asset is not the expected one",
+      "passed": true
+    },
+    {
+      "label": "Synthetic mismatch in reference",
+      "accepted": false,
+      "reason": "the payment's reference is not the expected one",
+      "passed": true
+    },
+    {
+      "label": "Synthetic mismatch in chain",
+      "accepted": false,
+      "reason": "the payment's chain is not the expected one",
+      "passed": true
+    },
+    {
+      "label": "Synthetic mismatch in amount_out",
+      "accepted": false,
+      "reason": "the payment's amount_out is not the expected one",
+      "passed": true
+    },
+    {
+      "label": "Synthetic mismatch in confidential",
+      "accepted": false,
+      "reason": "the payment's confidential is not the expected one",
+      "passed": true
+    },
+    {
+      "label": "Synthetic receipt with production witness and origin",
+      "accepted": false,
+      "reason": "receipt is for log synthetic.invoice.invalid, not api.agentsonintents.com/log",
+      "passed": true
+    }
+  ],
+  "payments": 0,
+  "partnerOperations": 0,
+  "noTileRequestForWrongOrigin": true,
+  "completedAt": "2026-12-25T11:10:14.457Z"
+}

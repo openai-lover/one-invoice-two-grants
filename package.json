@@ -13,7 +13,9 @@
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
     "test": "node --test tests/*.test.ts",
-    "verify:case": "node scripts/verify.ts"
+    "verify:case": "npm run verify:records && node scripts/verify.ts",
+    "verify:records": "node scripts/check-records.mjs",
+    "verify:public": "node scripts/witness.mjs"
   },
   "devDependencies": {
     "@types/node": "^24.10.0",

@@ -10,7 +10,7 @@
 2. Select Ledger only. It blocks a new call while the invoice stays open.
 3. Restore the receipt, change only the reference, then inspect the evidence for invoice C.
 
-**Synthetic payment.** The browser runs the official SDK against an isolated two-entry test log, with a locally generated ephemeral recipient key. The local state shows what happens if a receipt matches. No real withdrawal, hosted receipt, witness verification or BSC wallet receipt has been obtained.
+**Synthetic payment.** The browser runs the official SDK against an isolated two-entry test log, with a locally generated ephemeral recipient key. The local state shows what happens if a receipt matches. No real withdrawal, hosted payment receipt or BSC wallet receipt has been obtained. A separate read-only experiment verified a public witness checkpoint.
 
 ## Reproduce
 
@@ -26,6 +26,15 @@ npm run preview
 ```
 
 The verifier starts twenty threads with two synthetic grants on a temporary SQLite database. It runs the SDK and rechecks the recipient signature on the server side before matching one operation. The private ledger persists an encrypted request and key before dispatch. The harness deliberately closes its database connection after the first mock call and reconnects. Timing covers receipt verification, acknowledgment and final matching. No partner action occurs. The public site contains no payment method or partner secret.
+
+## Public witness and receipt isolation
+
+The [separate public check](evidence/witness-boundary.md) used the official SDK to verify a fresh witness response. The observed tree contained 20,955 leaves. Hashes from two public tiles yielded the same tree root. The test receipt was rejected under the real origin before a tile request. This demonstrates the separation of the local proof and the hosted log. It cannot establish a payout.
+
+- `npm run verify:records` checks stored summaries and repeats the SDK receipt isolation test offline. It runs as part of `verify:case`. The recorded summaries omit the full witness response.
+- `npm run verify:public` verifies a fresh witness response and reads public catalog and hash tiles. It needs no credentials, invokes no payment operation and leaves the repository unchanged. A new tree size is expected as the log grows.
+
+[Recorded witness and controls](evidence/public-witness.json) · [Read-only script](scripts/witness.mjs) · [Earlier observation](evidence/witness-initial.json)
 
 ## Trust model
 

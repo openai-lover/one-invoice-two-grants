@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# BLOCKED · One Invoice, Two Grants
 
-Latest verified public revision [ede641a5ea](https://github.com/openai-lover/one-invoice-two-grants/commit/ede641a5eaea03ff937dd92522839cb23c98ff1d) · [App](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Video](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · NEAR Intents · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420810063782254) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+The public NEAR witness signature and 20,955-leaf checkpoint matched. The hosted check rejected the synthetic receipt. Confidential execution and BSC payout remain unverified. [Witness evidence](../evidence/witness-boundary.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 # One Invoice, Two Grants
 
