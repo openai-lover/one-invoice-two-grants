@@ -1,12 +1,12 @@
-# BLOCKED · One Invoice, Two Grants
+# SUBMITTED · One Invoice, Two Grants
 
 2026-12-25 UTC · NEAR Intents · KYUMIN KIM
 
 [Website](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420810063782254) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+[One Invoice, Two Grants](https://www.hackquest.io/ko/projects/One-Invoice-Two-Grants) received a success message for NEAR Intents at BNB Privacy Hackathon on 25 December 2026 at 12:55 UTC. The refreshed dashboard listed this submission. We reopened its entry at 12:56 UTC and verified both track selections and all four URLs. Judging eligibility remains unconfirmed.
 
-The public NEAR witness signature and 20,955-leaf checkpoint matched. The local SDK rejected the synthetic receipt against the real checkpoint without transmitting the receipt. Confidential execution and BSC payout remain unverified. [Witness evidence](../evidence/witness-boundary.md).
+The public NEAR witness signature and 20,955-leaf checkpoint matched. The local SDK rejected the synthetic receipt against the real checkpoint without transmitting the receipt. Confidential execution and BSC payout remain unverified. [Witness evidence](evidence/witness-boundary.md).
 
 See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 

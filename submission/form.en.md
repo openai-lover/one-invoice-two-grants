@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
 
 Project — One Invoice, Two Grants
 
@@ -18,9 +18,19 @@ Video pitch URL — https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp
 
 Custom Track — NEAR Intents
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+[One Invoice, Two Grants](https://www.hackquest.io/ko/projects/One-Invoice-Two-Grants) received a success message for NEAR Intents at BNB Privacy Hackathon on 25 December 2026 at 12:55 UTC. The refreshed dashboard listed this submission. We reopened its entry at 12:56 UTC and verified both track selections and all four URLs. Judging eligibility remains unconfirmed.
 
 The public NEAR witness signature and 20,955-leaf checkpoint matched. The local SDK rejected the synthetic receipt against the real checkpoint without transmitting the receipt. Confidential execution and BSC payout remain unverified. [Witness evidence](../evidence/witness-boundary.md).
+
+## Saved project profile
+
+A payment reply disappears. A replacement agent has a new grant. Can it verify the recipient without paying the same invoice twice?
+
+One Invoice, Two Grants keeps the invoice stable across permission changes. A local reservation blocks the retry. The NEAR Intents SDK checks a synthetic confidential withdrawal receipt. Change only the recipient reference to see the invoice remain open.
+
+Twenty local workers produced one reservation. The official witness signed a 20,955-leaf checkpoint whose root we reconstructed. The local SDK rejected the synthetic receipt against the real checkpoint. No partner payment, hosted withdrawal receipt, confidential intent or BSC payout was verified.
+
+KYUMIN KIM is the solo builder of One Invoice, Two Grants. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
 
 ## Supporting project description
 
@@ -30,7 +40,7 @@ A new permission should not pay an old invoice twice.
 
 One invoice survives a lost payment reply and a grant change. In the local experiment, twenty workers produced one reservation. The official SDK checked a synthetic exact-output withdrawal receipt against a two-entry local log. An ephemeral recipient key signed a single-use challenge. A different invoice for the same amount could still enter review.
 
-Replay the handoff, compare ledger only with the matching receipt and change just the recipient reference. A missing proof holds the invoice. Only public token metadata was read from the partner service. The mainnet-only beta, BSC payout, actual partner receipt and witness remain unverified. OpenAI Codex assisted implementation, testing and media. No redistribution license selected. Confirm final form order and limits in the account.
+Replay the handoff, compare ledger only with the matching receipt and change just the recipient reference. A missing proof holds the invoice. The public metadata and signed witness checkpoint were verified separately. Access to the mainnet beta, a BSC payout and a hosted withdrawal receipt remain unverified. OpenAI Codex assisted implementation, testing and media. No redistribution license selected.
 
 ## Review links
 
