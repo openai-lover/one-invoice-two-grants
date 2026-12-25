@@ -6,7 +6,7 @@
 
 HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
 
-The public NEAR witness signature and 20,955-leaf checkpoint matched. The hosted check rejected the synthetic receipt. Confidential execution and BSC payout remain unverified. [Witness evidence](../evidence/witness-boundary.md).
+The public NEAR witness signature and 20,955-leaf checkpoint matched. The local SDK rejected the synthetic receipt against the real checkpoint without transmitting the receipt. Confidential execution and BSC payout remain unverified. [Witness evidence](../evidence/witness-boundary.md).
 
 See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
