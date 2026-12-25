@@ -1,5 +1,7 @@
 # One Invoice, Two Grants
 
+**NEAR Intents nomination • Confidential agents.** The user is a business paying an invoice through a replacement agent. The test checks whether the new agent can recognize the obligation without relying on a second payment. The receipt is synthetic. No confidential intent has been executed on the live network.
+
 [Interactive demo](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [English pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-invoice-two-grants/blob/ede641a5eaea03ff937dd92522839cb23c98ff1d/src/recipient/check.ts) · [Release checks](deployments/release.json)
 
 **The permission changed. The invoice didn’t.** An accounting agent lost a payment response. A replacement grant can admit a new operation under the same key. A reservation blocks the retry, but can a recipient verify just that one settlement?
