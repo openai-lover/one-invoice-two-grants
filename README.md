@@ -1,5 +1,7 @@
 # One Invoice, Two Grants
 
+[Interactive demo](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [English pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-invoice-two-grants/blob/ede641a5eaea03ff937dd92522839cb23c98ff1d/src/recipient/check.ts) · [Release checks](deployments/release.json)
+
 **The permission changed. The invoice didn’t.** An accounting agent lost a payment response. A replacement grant can admit a new operation under the same key. A reservation blocks the retry, but can a recipient verify just that one settlement?
 
 [Link status](submission/links.json) · [SDK verification](src/recipient/check.ts) · [Local measurement](evidence/handoff.json) · [Independent inputs](fixtures/invoice.json)
@@ -38,3 +40,9 @@ On a private recipient machine, independently pin a trusted origin, log URL and 
 Run `node scripts/catalog.mjs` for five public reads. [Recorded samples](evidence/catalog.json) include BSC USDC at 18 decimal places. Catalog presence cannot establish eligibility for a confidential exact-output withdrawal. The [mainnet-only beta](https://docs.agentsonintents.com/integration/agent-api/overview) was not used to move funds. BSC payouts may be publicly visible. Receipt verification does not authenticate payer identity or establish wallet balances. External execution and local storage are not an atomic transaction.
 
 KYUMIN KIM built this with OpenAI Codex assistance, original code and system fonts. The MIT-licensed SDK and other dependencies retain their licenses. No public redistribution license selected for project code.
+
+## Reproducibility
+
+[Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
+
+The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.

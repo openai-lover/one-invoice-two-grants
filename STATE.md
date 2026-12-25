@@ -1,3 +1,11 @@
+# BLOCKED · Demo published
+
+Latest verified public revision [ede641a5ea](https://github.com/openai-lover/one-invoice-two-grants/commit/ede641a5eaea03ff937dd92522839cb23c98ff1d) · [App](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Video](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+
+The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+
+## Earlier development notes
+
 # One Invoice, Two Grants
 
 BUILDING · 2026-12-25T10:21:02.474Z UTC. About 21 days to the stated deadline of 2027-01-15 23:59 UTC.

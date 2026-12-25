@@ -1,1 +1,6 @@
-{"codebase":null,"app":null,"xPost":null,"video":null}
+{
+  "codebase": "https://github.com/openai-lover/one-invoice-two-grants",
+  "app": "https://one-invoice-two-grants-kyuminkim.vercel.app/",
+  "xPost": null,
+  "video": "https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4"
+}

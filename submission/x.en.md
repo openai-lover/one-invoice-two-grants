@@ -1,0 +1,1 @@
+An agent loses a payment reply. Its replacement gets a new grant. Watch a local ledger stop the retry and the NEAR Intents SDK check a synthetic receipt for one invoice. Change the reference to see why the match matters. https://one-invoice-two-grants-kyuminkim.vercel.app/

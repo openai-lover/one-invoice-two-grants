@@ -13,3 +13,9 @@ The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful
 - NEAR requires a confidential intent central to one of the three nominations. Demonstrate original value for an identified user and explain production readiness.
 
 Select Confidential agents only. The supplied local proof exercises the official receipt verifier. A partner-authorized confidential withdrawal, production witness and real receipt remain missing. Do not equate partner catalog access to an execution. Review actual submission eligibility and links before final submission.
+
+## Publication check
+
+[Source](https://github.com/openai-lover/one-invoice-two-grants) · [Demo](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
+
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.

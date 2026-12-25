@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "ede641a5eaea03ff937dd92522839cb23c98ff1d",
+  "repository": "https://github.com/openai-lover/one-invoice-two-grants",
+  "website": "https://one-invoice-two-grants-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:44:58.318000+00:00",
+  "deploymentId": "dpl_FMV1cQXUSUg953sYQUbwbBQrHKqh",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "one-invoice-two-grants",
+    "url": "https://one-invoice-two-grants-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:45:49.066Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'self'; connect-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'",
+        "title": "One Invoice, Two Grants | Confidential agents",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Replay the handoff Accounts payable Invoice A 42.00 USDC Signing authority Original grant Ready to pay New grant On standby Local ledger — New calls after handoff Invoice reserved Recipient receipt Amount — Reference — Confirmation None Awaiting proof A · Ready Same invoice / Different grant Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "overflowAt": [],
+        "middle": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Pause Accounts payable Invoice A 42.00 USDC Signing authority Original grant Access ended New grant Read-only recovery Local ledger 0 New calls after handoff Same invoice · Retry blocked Recipient receipt Amount — Reference — Confirmation None Awaiting proof A · Retry blocked Ledger alone · Still open Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "final": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Replay Accounts payable Invoice A 42.00 USDC Signing authority Original grant Access ended New grant Read-only recovery Local ledger 0 New calls after handoff Same invoice · Retry blocked Recipient receipt Amount 42 USDC Reference Matches A Confirmation Signed locally Test verified A · Settled in test C · Same amount accepted for review Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "changed": true,
+        "evidence": "Close One payment, two checks Twenty workers tried to reserve one invoice across two grants. SQLite admitted one. After a simulated lost reply and restart the original payment stayed open. Local check Result New mock calls after rotation 0 SDK receipt with test checkpoint Verified Changed invoice reference Rejected Hosted withdrawal Untested Only the recipient’s own terms are needed. A local two-entry test log and an ephemeral signing key stand in for hosted evidence and a real payee. Agent SDK 0.9.8 · Local run 2026-12-25T10:32:41.786Z Catalog only · 5/5 reads · p95 1531 ms · 46 BSC assets. Withdrawal support remains unverified.",
+        "evidenceOpened": true,
+        "fault": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Replay Accounts payable Invoice A 42.00 USDC Signing authority Original grant Access ended New grant Read-only recovery Local ledger 0 New calls after handoff Same invoice · Retry blocked Recipient receipt Amount 42 USDC Reference Mismatch Confirmation None Rejected A stays open · Wrong reference C · Same amount accepted for review Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:45:51.135Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'self'; connect-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'",
+        "title": "One Invoice, Two Grants | Confidential agents",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Replay the handoff Accounts payable Invoice A 42.00 USDC Original grant Ready to pay New grant On standby Local ledger — New calls after handoff Invoice reserved Recipient receipt Amount — Reference — Confirmation None Awaiting proof A · Ready Same invoice / Different grant Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "overflowAt": [],
+        "middle": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Pause Accounts payable Invoice A 42.00 USDC Original grant Access ended New grant Read-only recovery Local ledger 0 New calls after handoff Same invoice · Retry blocked Recipient receipt Amount — Reference — Confirmation None Awaiting proof A · Retry blocked Ledger alone · Still open Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "final": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Replay Accounts payable Invoice A 42.00 USDC Original grant Access ended New grant Read-only recovery Local ledger 0 New calls after handoff Same invoice · Retry blocked Recipient receipt Amount 42 USDC Reference Matches A Confirmation Signed locally Test verified A · Settled in test C · Same amount accepted for review Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "changed": true,
+        "evidence": "Close One payment, two checks Twenty workers tried to reserve one invoice across two grants. SQLite admitted one. After a simulated lost reply and restart the original payment stayed open. Local check Result New mock calls after rotation 0 SDK receipt with test checkpoint Verified Changed invoice reference Rejected Hosted withdrawal Untested Only the recipient’s own terms are needed. A local two-entry test log and an ephemeral signing key stand in for hosted evidence and a real payee. Agent SDK 0.9.8 · Local run 2026-12-25T10:32:41.786Z Catalog only · 5/5 reads · p95 1531 ms · 46 BSC assets. Withdrawal support remains unverified.",
+        "evidenceOpened": true,
+        "fault": "One Invoice, Two Grants Synthetic handoff · No money moves The payment permission changed. The invoice didn’t. Replay Accounts payable Invoice A 42.00 USDC Original grant Access ended New grant Read-only recovery Local ledger 0 New calls after handoff Same invoice · Retry blocked Recipient receipt Amount 42 USDC Reference Mismatch Confirmation None Rejected A stays open · Wrong reference C · Same amount accepted for review Next step Restart Ledger only Change reference Withhold proof Inspect evidence NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:45:52.143Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 5429025,
+      "expectedDuration": 135,
+      "localSha256": "860ce8bc9160e75191037534661d8630259a5ddf637f060ee42814d99b733c55",
+      "remoteSha256": "860ce8bc9160e75191037534661d8630259a5ddf637f060ee42814d99b733c55",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 2919,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}
