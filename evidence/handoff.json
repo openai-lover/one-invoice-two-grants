@@ -1,0 +1,18 @@
+{
+  "observed": "2026-12-25T10:32:41.786Z",
+  "scope": "Synthetic server and two-leaf log. No mainnet execution.",
+  "attempts": 20,
+  "accepted": 1,
+  "grants": 2,
+  "originalMockCalls": 1,
+  "afterRestart": "Unknown",
+  "newCalls": 0,
+  "other": true,
+  "extra": false,
+  "altered": false,
+  "closed": true,
+  "duplicate": false,
+  "wrongReference": "rejected",
+  "verificationMs": 4.886,
+  "realCalls": 0
+}

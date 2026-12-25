@@ -1,0 +1,12 @@
+{
+  "org": "studio",
+  "id": "A",
+  "operation": "op_local_A",
+  "recipient": "illustration.invalid",
+  "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+  "reference": "training-invoice-a-38457",
+  "chain": "bsc",
+  "confidential": true,
+  "amount_out": "42000000000000000000",
+  "max_amount_in": "43000000000000000000"
+}

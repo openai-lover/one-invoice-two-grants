@@ -1,0 +1,40 @@
+# One Invoice, Two Grants
+
+**The permission changed. The invoice didn’t.** An accounting agent lost a payment response. A replacement grant can admit a new operation under the same key. A reservation blocks the retry, but can a recipient verify just that one settlement?
+
+[Link status](submission/links.json) · [SDK verification](src/recipient/check.ts) · [Local measurement](evidence/handoff.json) · [Independent inputs](fixtures/invoice.json)
+
+1. Replay the handoff. Follow invoice A across both grants.
+2. Select Ledger only. It blocks a new call while the invoice stays open.
+3. Restore the receipt, change only the reference, then inspect the evidence for invoice C.
+
+**Synthetic payment.** The browser runs the official SDK against an isolated two-entry test log, with a locally generated ephemeral recipient key. The local state shows what happens if a receipt matches. No real withdrawal, hosted receipt, witness verification or BSC wallet receipt has been obtained.
+
+## Reproduce
+
+Use Node 25.9.0, npm 11, a recent browser with Ed25519 support, and HTTPS or loopback.
+
+```sh
+npm ci --ignore-scripts
+npm run lint
+npm test
+npm run verify:case
+npm run build
+npm run preview
+```
+
+The verifier starts twenty threads with two synthetic grants on a temporary SQLite database. It runs the SDK and rechecks the recipient signature on the server side before matching one operation. The private ledger persists an encrypted request and key before dispatch. The harness deliberately closes its database connection after the first mock call and reconnects. Timing covers receipt verification, acknowledgment and final matching. No partner action occurs. The public site contains no payment method or partner secret.
+
+## Trust model
+
+The [Agent API guide](https://docs.agentsonintents.com/integration/agent-api/status-and-errors) explains grant-scoped idempotency. Invoice identity uses the organization and the invoice ID. Unknown, retired, pending and contradictory operations cannot trigger a second send. Independent proven operations require overpayment review. If evidence is unavailable the app holds the invoice. A manual policy would require a statement, signed attribution and execution record reviewed separately by two people within 24 hours. This build does not automate manual closure.
+
+[Official SDK 0.9.8](https://github.com/NEAR-Intents-Agent-API/sdk-typescript/tree/26be9db49ddedbfb601f8fefdbb23107e7b15ece) verifies terms, inclusion and exact output. The fixture uses a permanently isolated origin. The expected invoice and synthetic checkpoint are separate verifier inputs. Both fixtures were made for this test, so their agreement cannot prove a hosted settlement. Recreate them offline with node scripts/make-synthetic.mjs. The original unsigned synthetic inputs must never serve as real configuration.
+
+On a private recipient machine, independently pin a trusted origin, log URL and witness public key as described in [.env.example](.env.example) and the [receipt guide](https://docs.agentsonintents.com/integration/agent-api/receipts). Pipe a JSON object with the approved receipt and independently pre-agreed invoice to `node scripts/recipient.ts`. It fetches a witness checkpoint and public tiles, never the payer’s ledger. The private [lookup adapter](src/server/partner.ts) supports read-only lookup, status and receipt retrieval with operator-supplied partner access. Keep keys and idempotency queries out of application and proxy logs. The code is not connected to an authorized partner service here.
+
+## Measured scope
+
+Run `node scripts/catalog.mjs` for five public reads. [Recorded samples](evidence/catalog.json) include BSC USDC at 18 decimal places. Catalog presence cannot establish eligibility for a confidential exact-output withdrawal. The [mainnet-only beta](https://docs.agentsonintents.com/integration/agent-api/overview) was not used to move funds. BSC payouts may be publicly visible. Receipt verification does not authenticate payer identity or establish wallet balances. External execution and local storage are not an atomic transaction.
+
+KYUMIN KIM built this with OpenAI Codex assistance, original code and system fonts. The MIT-licensed SDK and other dependencies retain their licenses. No public redistribution license selected for project code.

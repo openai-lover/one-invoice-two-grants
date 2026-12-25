@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "origin": "synthetic.invoice.invalid",
+  "leaf_index": "0",
+  "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-25T00:00:00Z\",\"evidenceHash\":\"3360c252f699e1bbfee8e04ff2ffcf1fd03d217e08c3ad334157237cf265997c\",\"resourceId\":\"op_local_A\",\"salt\":\"CQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQk=\"}",
+  "terms": "{\"type\":\"withdraw\",\"recipient\":\"illustration.invalid\",\"asset\":\"nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near\",\"reference\":\"training-invoice-a-38457\",\"chain\":\"bsc\",\"confidential\":true,\"amount_out\":\"42000000000000000000\",\"max_amount_in\":\"43000000000000000000\",\"tx_hash\":\"synthetic-only\"}"
+}

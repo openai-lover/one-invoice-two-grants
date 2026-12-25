@@ -1,0 +1,9 @@
+{
+  "node": "v25.9.0",
+  "sha256": "0ffcea35cca130b5942dcf1ed1f9e8f47fcd07acb715bfc657bea5276b96ad36",
+  "files": {
+    "dist/assets/index-DyjU-pgq.js": "efa6989b251e45cea888fb2c3c80bb4cda1d827dda5d1ca47b0358251ecfad45",
+    "dist/assets/index-FQdwOlNc.css": "51f123c2628a665c9fab802ce781a14f72ef32486250a30c6c4c0a877a9a94b6",
+    "dist/index.html": "5697db70f0b1fbedfc583fad12df997f2a33b7b0be6fe36462557cee7c149eff"
+  }
+}

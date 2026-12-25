@@ -1,0 +1,110 @@
+{
+  "scope": "Public metadata only. Withdrawal eligibility not established.",
+  "endpoint": "https://api.agentsonintents.com/v1/tokens",
+  "attempts": [
+    {
+      "observed": "2026-12-25T10:24:12.406Z",
+      "ms": 1531,
+      "status": 200,
+      "bscCount": 46,
+      "tokens": [
+        {
+          "asset_id": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+          "symbol": "USDC",
+          "decimals": 18,
+          "blockchain": "bsc"
+        },
+        {
+          "asset_id": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "symbol": "USDT",
+          "decimals": 18,
+          "blockchain": "bsc"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-25T10:24:14.539Z",
+      "ms": 981,
+      "status": 200,
+      "bscCount": 46,
+      "tokens": [
+        {
+          "asset_id": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+          "symbol": "USDC",
+          "decimals": 18,
+          "blockchain": "bsc"
+        },
+        {
+          "asset_id": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "symbol": "USDT",
+          "decimals": 18,
+          "blockchain": "bsc"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-25T10:24:16.121Z",
+      "ms": 444,
+      "status": 200,
+      "bscCount": 46,
+      "tokens": [
+        {
+          "asset_id": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+          "symbol": "USDC",
+          "decimals": 18,
+          "blockchain": "bsc"
+        },
+        {
+          "asset_id": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "symbol": "USDT",
+          "decimals": 18,
+          "blockchain": "bsc"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-25T10:24:17.166Z",
+      "ms": 440,
+      "status": 200,
+      "bscCount": 46,
+      "tokens": [
+        {
+          "asset_id": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+          "symbol": "USDC",
+          "decimals": 18,
+          "blockchain": "bsc"
+        },
+        {
+          "asset_id": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "symbol": "USDT",
+          "decimals": 18,
+          "blockchain": "bsc"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-25T10:24:18.207Z",
+      "ms": 469,
+      "status": 200,
+      "bscCount": 46,
+      "tokens": [
+        {
+          "asset_id": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+          "symbol": "USDC",
+          "decimals": 18,
+          "blockchain": "bsc"
+        },
+        {
+          "asset_id": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "symbol": "USDT",
+          "decimals": 18,
+          "blockchain": "bsc"
+        }
+      ]
+    }
+  ],
+  "successes": 5,
+  "failures": 0,
+  "median": 469,
+  "p95": 1531
+}

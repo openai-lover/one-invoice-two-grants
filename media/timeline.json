@@ -1,0 +1,33 @@
+{
+ "title":"One Invoice, Two Grants",
+ "duration":135,
+ "actions":[[0.4,"click","[data-run]"],[45,"click","[data-ledger]"],[60,"click","[data-ledger]"],[62,"click","[data-evidence]"],[89,"click","[data-close]"],[90,"click","[data-fault]"],[103,"click","[data-fault]"],[104,"click","[data-pending]"],[119,"click","[data-pending]"]],
+ "captions":[
+   [0,4,"An accounting agent loses the reply to a payment request."],
+   [4,8,"The payment permission changed, but the invoice stayed the same."],
+   [8,13,"With a new grant, reusing the same key can start another payment."],
+   [13,18,"Our local ledger blocks the retry against the original invoice."],
+   [18,23,"The NEAR Intents SDK checks one receipt against the agreed terms."],
+   [23,27,"A test recipient signs a fresh challenge for that operation."],
+   [27,34,"After both checks, the simulated payment closes without another call."],
+   [34,40,"Invoice C has the same amount but a different reference."],
+   [40,45,"It enters review while the original invoice stays closed."],
+   [45,51,"Take away the receipt and the ledger still blocks another call."],
+   [51,57,"Can the recipient now tell whether the original payment settled?"],
+   [57,62,"The invoice stays open until a matching receipt arrives."],
+   [62,68,"We tested twenty workers across two grants and one database."],
+   [68,73,"Only one reservation survived, even after the simulated interruption."],
+   [73,79,"The hosted token catalog responded to all five public reads."],
+   [79,84,"The withdrawal and the receipt are synthetic in this test."],
+   [84,90,"The verifier checks a separate local checkpoint and a test log."],
+   [90,97,"Now change only the reference that the recipient expects."],
+   [97,104,"The receipt no longer matches, so the invoice stays open."],
+   [104,110,"A missing proof also leaves the payment waiting for review."],
+   [110,115,"The recipient can check one item without opening other invoices."],
+   [115,120,"A payout on BNB Smart Chain can still be public."],
+   [120,125,"Restoring the original evidence closes the simulated invoice again."],
+   [125,130,"The count of new payment calls still reads zero."],
+   [130,135,"Replay the handoff and check which receipt closes invoice A."]
+ ],
+ "thumb":39,"checks":[3,20,41,57,75,96,109,134],"viewport":[1440,720],"replayHz":2
+}

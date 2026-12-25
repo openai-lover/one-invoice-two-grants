@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One Invoice, Two Grants | Confidential agents</title></head>
+<body><header><strong><svg viewBox="0 0 38 36" aria-hidden="true"><path d="M1 1H25V22L17 30H1ZM10 7H36V35H10ZM17 13H30M17 19H30M17 25H24" stroke="currentColor" fill="none" stroke-width="2"/></svg>One Invoice, Two Grants</strong><span>Synthetic handoff · No money moves</span></header>
+<main><div class="intro"><h1>The payment permission changed. The invoice didn’t.</h1><button data-run></button></div>
+<article>
+<div class="bar"><span>Accounts payable</span><b>Invoice A</b><span>42.00 USDC</span></div>
+<div class="columns">
+<section class="grants"><h2>Signing authority</h2><div id="grant1"><b>Original grant</b><p id="old"></p></div><div id="grant2"><b>New grant</b><p id="replacement"></p></div></section>
+<section class="ledger"><h2>Local ledger</h2><strong id="calls">—</strong><p>New calls after handoff</p><div id="lock"></div></section>
+<section class="receipt"><h2>Recipient receipt</h2><div class="row"><span>Amount</span><b id="amt"></b></div><div class="row"><span>Reference</span><b id="ref"></b></div><div class="row"><span>Confirmation</span><b id="ack"></b></div><div id="stamp"></div></section>
+</div><div class="conclusion" aria-live="polite"><b id="result"></b><span id="other"></span></div>
+</article>
+<nav><button data-next>Next step</button><button data-restart>Restart</button><button data-ledger>Ledger only</button><button data-fault>Change reference</button><button data-pending>Withhold proof</button><button data-evidence>Inspect evidence</button></nav>
+<footer>NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.</footer></main>
+<dialog aria-label="Handoff evidence"><button data-close>Close</button><div id="proof"></div></dialog><script type="module" src="/src/main.ts"></script></body></html>
