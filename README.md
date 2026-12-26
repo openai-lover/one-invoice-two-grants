@@ -1,5 +1,11 @@
 # One Invoice, Two Grants
 
+## Judge walkthrough · 26 December 2026
+
+Verify signed log rechecks a public NEAR witness checkpoint with 21,920 leaves. The synthetic receipt passes in the test log and fails under the public origin. A separate 20-worker reservation test admitted one request across two grants. No confidential intent or BSC payout was executed.
+
+[Open the interactive check](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
 **NEAR Intents nomination • Confidential agents.** The user is a business paying an invoice through a replacement agent. The test checks whether the new agent can recognize the obligation without relying on a second payment. The receipt is synthetic. No confidential intent has been executed on the live network.
 
 [Interactive demo](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [English pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-invoice-two-grants/blob/ede641a5eaea03ff937dd92522839cb23c98ff1d/src/recipient/check.ts) · [Release checks](deployments/release.json)
@@ -57,3 +63,12 @@ KYUMIN KIM built this with OpenAI Codex assistance, original code and system fon
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
 The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+
+## Recheck the public log in the browser
+
+Select **Verify signed log**. This runs locally on each click. The browser checks an Ed25519 signature over a saved public response with the witness key from the official SDK guide. It checks the captured nonce and origin, then combines 85 complete subtrees and 160 trailing hashes to recover the root for **21,920 leaves**. These are aggregate public hashes. The observation on 26 December is distinct from the earlier 20,955-leaf check. A saved nonce cannot establish current freshness.
+
+The same click runs the official SDK on a synthetic receipt under two trust settings. Only its two-leaf training log accepts it. The public origin rejects the receipt before any tile request. A changed reference also fails locally. The recipient key is temporary and local. This does not establish hosted execution, BSC delivery or a genuine recipient's acknowledgment.
+
+- Run `node --test tests/witness.test.ts` for offline controls including changed headers and incomplete tiles.
+- Run `node scripts/sample.ts` for new anonymous reads. It requests a fresh official SDK witness and a second nonce-bound envelope in parallel, requires identical heads and verifies the public tiles. An advancing head can require another attempt. The browser reads [the retained snapshot](evidence/signed-head.json) and sends no invoice or grant to a service. Only an explicit `--record` replaces this sample.

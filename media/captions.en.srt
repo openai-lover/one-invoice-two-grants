@@ -69,19 +69,19 @@ Only one reservation survived, even
 after the simulated interruption.
 
 15
-00:01:13,000 --> 00:01:19,000
-The hosted token catalog responded
-to all five public reads.
+00:01:13,200 --> 00:01:18,600
+Here is a separate signed
+checkpoint from the public witness.
 
 16
-00:01:19,000 --> 00:01:24,000
-The withdrawal and the receipt
-are synthetic in this test.
+00:01:19,000 --> 00:01:24,400
+We checked twenty-one thousand
+nine hundred and twenty leaves.
 
 17
-00:01:24,000 --> 00:01:30,000
-The verifier checks a separate
-local checkpoint and a test log.
+00:01:24,900 --> 00:01:29,500
+The test receipt only
+passes in our local log.
 
 18
 00:01:30,000 --> 00:01:37,000

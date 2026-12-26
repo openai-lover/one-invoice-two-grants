@@ -120,19 +120,19 @@
       "Only one reservation survived, even after the simulated interruption."
     ],
     [
-      73,
-      79,
-      "The hosted token catalog responded to all five public reads."
+      73.2,
+      78.6,
+      "Here is a separate signed checkpoint from the public witness."
     ],
     [
       79,
-      84,
-      "The withdrawal and the receipt are synthetic in this test."
+      84.4,
+      "We checked twenty-one thousand nine hundred and twenty leaves."
     ],
     [
-      84,
-      90,
-      "The verifier checks a separate local checkpoint and a test log."
+      84.9,
+      89.5,
+      "The test receipt only passes in our local log."
     ],
     [
       90,
@@ -175,15 +175,12 @@
       "Replay the handoff and check which receipt closes invoice A."
     ]
   ],
-  "thumb": 39,
+  "thumb": 81,
   "checks": [
-    3,
-    20,
-    41,
-    57,
-    75,
-    96,
-    109,
+    2,
+    70,
+    81,
+    94,
     134
   ],
   "viewport": [
@@ -191,5 +188,10 @@
     720
   ],
   "replayHz": 2,
-  "website": "one-invoice-two-grants-kyuminkim.vercel.app"
+  "website": "one-invoice-two-grants-kyuminkim.vercel.app",
+  "verification": [
+    72.7,
+    90,
+    "21,920"
+  ]
 }

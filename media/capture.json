@@ -6,6 +6,14 @@
   ],
   "duration": 135,
   "sourceFrames": 271,
+  "verification": {
+    "start": 72.7,
+    "end": 90,
+    "measuredClickMs": 158,
+    "text": "21,920 leaves matched · Test receipt accepted locally, rejected under public origin.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
   "replayHz": 2,
   "actions": [

@@ -1,6 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One Invoice, Two Grants | Confidential agents</title></head>
 <body><header><strong><svg viewBox="0 0 38 36" aria-hidden="true"><path d="M1 1H25V22L17 30H1ZM10 7H36V35H10ZM17 13H30M17 19H30M17 25H24" stroke="currentColor" fill="none" stroke-width="2"/></svg>One Invoice, Two Grants</strong><span>Synthetic handoff · No money moves</span></header>
 <main><div class="intro"><h1>The payment permission changed. The invoice didn’t.</h1><button data-run></button></div>
+<aside class="witness">
+<button data-verify-now aria-controls="decision">Verify signed log <span aria-hidden="true">↗</span></button>
+<div id="decision"><small>NEAR Intents · Public snapshot, 26 Dec 2026</small>
+<div data-verify-result role="status"></div><p>Can this test receipt pass against the public log?</p></div>
+</aside>
 <article>
 <div class="bar"><span>Accounts payable</span><b>Invoice A</b><span>42.00 USDC</span></div>
 <div class="columns">
@@ -10,5 +15,5 @@
 </div><div class="conclusion" aria-live="polite"><b id="result"></b><span id="other"></span></div>
 </article>
 <nav><button data-next>Next step</button><button data-restart>Restart</button><button data-ledger>Ledger only</button><button data-fault>Change reference</button><button data-pending>Withhold proof</button><button data-evidence>Inspect evidence</button></nav>
-<footer>NEAR Intents SDK · Local test log only. A BNB Smart Chain payout can still be public.</footer></main>
+<footer>NEAR Intents SDK · Synthetic withdrawal. A BNB Smart Chain payout can still be public.</footer></main>
 <dialog aria-label="Handoff evidence"><button data-close>Close</button><div id="proof"></div></dialog><script type="module" src="/src/main.ts"></script></body></html>

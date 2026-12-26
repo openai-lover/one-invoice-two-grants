@@ -56,3 +56,20 @@ Promise.all([demo(),demo(true)]).then(([a,b])=>{
  mismatch=b.status==='rejected'
  render(lastIndex,lastFault)
 }).catch(()=>{checked=false;render(lastIndex,lastFault)})
+
+import {compare} from './recipient/witness.ts'
+import sample from '../evidence/signed-head.json'
+const verify=document.querySelector<HTMLButtonElement>('[data-verify-now]')!
+const decision=elem('[data-verify-result]')
+verify.onclick=async()=>{
+ verify.disabled=true
+ decision.textContent=''
+ decision.removeAttribute('data-error')
+ try {
+  const report=await compare(sample)
+  decision.textContent=report.size.toLocaleString('en-US')+' leaves matched · Test receipt accepted locally, rejected under public origin.'
+ } catch {
+  decision.setAttribute('data-error','')
+  decision.textContent='Check incomplete. No withdrawal was verified.'
+ } finally {verify.disabled=false}
+}

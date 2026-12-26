@@ -28,11 +28,11 @@
 
 00:01:08  Only one reservation survived, even after the simulated interruption.
 
-00:01:13  The hosted token catalog responded to all five public reads.
+00:01:13  Here is a separate signed checkpoint from the public witness.
 
-00:01:19  The withdrawal and the receipt are synthetic in this test.
+00:01:19  We checked twenty-one thousand nine hundred and twenty leaves.
 
-00:01:24  The verifier checks a separate local checkpoint and a test log.
+00:01:24  The test receipt only passes in our local log.
 
 00:01:30  Now change only the reference that the recipient expects.
 

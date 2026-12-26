@@ -1,0 +1,26 @@
+{
+  "previousRevision": "2578714a1ba9d3daaa31321f027fe7e49b802971",
+  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "tests": 17,
+  "version": "2026-12-26",
+  "sourceFiles": {
+    "deployments/web.tar.gz": "7bb665a948e276c1968f0bcc6cf4eaf535e63ba7cb04a4c34591cb3ad8aab3ff",
+    "media/pitch.mp4": "1127e08df3c002f9e45aab3a26c8dba0cab6965f4d38172b133d59e78a021db0",
+    "media/captions.en.srt": "f6d71d7cbcc35d287d957347ab9b255336a04798a544aa505c0f4981755651b1",
+    "media/thumbnail.png": "36d4267a2f95ade79790d3462a3e2582d8dd0bb3781788e144304b98ab071539"
+  },
+  "assets": {
+    "assets/index-ANE7rOp2.js": "9cdb66ce0594619d85efba466ddda8b241acd9f288f307cf204e394e386ff867",
+    "assets/index-DHqWCgGI.css": "1a0191a13dc275f163240a988f5cdaa801c0a234bc8cd696576a89f116f488da",
+    "index.html": "5b376e8837d3f7bcbb5874cb9bef98d29cf2670d11347970287078c25b05be99"
+  },
+  "duration": 135,
+  "verification": {
+    "start": 72.7,
+    "end": 90,
+    "measuredClickMs": 158,
+    "text": "21,920 leaves matched · Test receipt accepted locally, rejected under public origin.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  }
+}

@@ -2,3 +2,23 @@ body{background:#0e2141;color:#f8f4e9;font-family:"Avenir Next",system-ui,sans-s
 @media(max-width:1000px){section{padding:20px 16px}.row,.row b{font-size:13px}nav{gap:4px}}
 @media(max-width:780px){header{padding:14px 0;gap:7px}header svg{display:none}header strong{font-size:16px}header span{font-size:12px;max-width:140px;text-align:right}.intro{display:block;text-align:center;padding:17px 0}.intro h1{font-size:29px;max-width:500px;margin:auto auto 14px}.bar{font-size:12px;gap:2px;padding:12px}.bar b{font-size:13px}.columns{grid-template-columns:1fr 1fr}.grants{grid-column:1/-1;display:flex;justify-content:space-around;border-bottom:1px dotted #c3c3b7}.grants h2,.grants #grant1:after{display:none}.grants>div{padding-left:13px;font-size:13px}.grants>div:before{width:6px;height:6px;top:4px}.grants>div+div{margin-top:0}.grants p{font-size:12px}.ledger{border:0}.ledger strong{font-size:43px}.ledger p,#lock{font-size:13px}.ledger p{margin:3px 0 8px}h2{font-size:15px;margin-bottom:11px}section{padding:14px 9px}.row,.row b{font-size:11px;display:block}.row{margin-bottom:5px}#stamp{font-size:13px;padding:3px 5px}.conclusion{display:block;padding:12px;text-align:center;font-size:13px}.conclusion b{display:block;font-size:16px}.conclusion span{display:block}nav{margin:20px auto 6px;gap:0}nav button{font-size:13px;padding:4px 6px}footer{font-size:12px}}
 @media(min-width:1100px) and (max-height:760px){.intro{padding:22px 0}header{padding:15px 0}section{padding:17px 27px}}
+
+.intro{padding:21px 0 18px}
+.witness{margin-bottom:17px;border-left:3px solid #7fe7ca;padding:10px 17px;
+ display:flex;align-items:center;gap:22px;background:#172f52}
+.witness button{background:#aff4da;border-radius:5px;padding:9px 16px;color:#0c3442;white-space:nowrap}
+.witness button span{padding-left:12px}
+.witness small{display:block;color:#c0d9f2;font-size:13px;font-weight:500}
+.witness p,.witness [role=status]{font-size:16px;font-weight:600}
+.witness [role=status]:not(:empty)+p{display:none}
+.witness [role=status]{color:#a6f8d9}
+.witness [data-error]{color:#ffc3a4}
+@media(min-width:1100px) and (max-height:760px){
+ header{padding:10px 0}.intro{padding:17px 0 14px}h1{font-size:49px}.columns{min-height:194px}
+ .witness{margin-bottom:13px}nav{margin:22px auto 6px}
+}
+@media(max-width:780px){
+ .witness{margin:0 auto 13px;padding:9px 12px;gap:10px;flex-wrap:wrap;justify-content:center;text-align:center}
+ .witness button{min-height:38px;padding:7px 14px}.witness small{font-size:11px}.witness p,.witness [role=status]{font-size:13px}
+ .intro{padding:15px 0 12px}
+}
