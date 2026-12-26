@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/one-invoice-two-grants
 
 App website URL — https://one-invoice-two-grants-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136420810063782254
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136671744790536558
 
 Video pitch URL — https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4
 

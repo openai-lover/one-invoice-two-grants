@@ -1,6 +1,6 @@
 # Account check · SUBMITTED
 
-2026-12-25 UTC · [Website](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420810063782254) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+2026-12-25 UTC · [Website](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671744790536558) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 [One Invoice, Two Grants](https://www.hackquest.io/ko/projects/One-Invoice-Two-Grants) received a success message for NEAR Intents at BNB Privacy Hackathon on 25 December 2026 at 12:55 UTC. The refreshed dashboard listed this submission. We reopened its entry at 12:56 UTC and verified both track selections and all four URLs. Judging eligibility remains unconfirmed.
 
