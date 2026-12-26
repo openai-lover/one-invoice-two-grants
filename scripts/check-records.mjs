@@ -54,3 +54,9 @@ await assert.rejects(verifyPaymentReceipt(receipt, {
 }), NoteError)
 assert.equal(requests, 0)
 console.log('Stored checkpoint and tile summaries agree. Local receipt accepted only with the isolated fixture. No hosted payment verified.')
+
+const {auditExtension}=await import('../src/recipient/witness.ts')
+const extension=read('evidence/extension')
+const audit=await auditExtension(read('evidence/signed-head'),extension.sample,extension.bridge)
+assert.ok(audit.added>0 && audit.changedRejected && audit.receiptTest.publicOrigin==='rejected')
+console.log('Signed log growth',audit)

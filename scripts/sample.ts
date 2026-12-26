@@ -2,7 +2,7 @@
 import {DEFAULT_BASE_URL,fetchWitnessCheckpoint,logTileReader} from '@near-intents-agent-api/sdk'
 import {strict as assert} from 'node:assert'
 import {randomBytes} from 'node:crypto'
-import {writeFileSync} from 'node:fs'
+import {readFileSync,writeFileSync} from 'node:fs'
 import {key,base,origin,signedHead,compare} from '../src/recipient/witness.ts'
 
 assert.equal(DEFAULT_BASE_URL,'https://api.agentsonintents.com')
@@ -29,3 +29,14 @@ async function tile(level:number,offset:number,length:number){
 ;[sample.upper,sample.tail]=await Promise.all([tile(1,0,whole),tile(0,whole,rest)])
 console.log(sample.observedUTC,await compare(sample))
 if(process.argv.includes('--record'))writeFileSync('evidence/signed-head.json',JSON.stringify(sample,null,2)+'\n')
+
+if(process.argv.includes('--extension')){
+ const previous=JSON.parse(readFileSync('evidence/signed-head.json','utf8'))
+ const before=await signedHead(previous)
+ const edge=Math.floor(before.size/256)
+ assert(whole>edge&&before.size%256!==0)
+ const bridge=await tile(0,edge,256)
+ const {extend}=await import('../src/recipient/witness.ts')
+ console.log(await extend(previous,sample,bridge))
+ if(process.argv.includes('--save-extension'))writeFileSync('evidence/extension.json',JSON.stringify({sample,bridge},null,2)+'\n')
+}

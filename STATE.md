@@ -2,7 +2,7 @@
 
 ## Judge walkthrough · 26 December 2026
 
-Verify signed log rechecks a public NEAR witness checkpoint with 21,920 leaves. The synthetic receipt passes in the test log and fails under the public origin. A separate 20-worker reservation test admitted one request across two grants. No confidential intent or BSC payout was executed.
+Verify signed log checks two public NEAR witness checkpoints. The earlier 21,920 entries match the prefix of 22,144. Change one boundary hash and the check fails. The synthetic receipt remains valid only in a test log. A separate local ledger accepted one of 20 concurrent reservations. No confidential intent or BSC payout was executed.
 
 [Open the interactive check](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 

@@ -1,8 +1,12 @@
 # One Invoice, Two Grants
 
+## Current browser check
+
+Verify signed log checks two public NEAR witness checkpoints. The earlier 21,920 entries match the prefix of 22,144. Change one boundary hash and the check fails. The synthetic receipt remains valid only in a test log. A separate local ledger accepted one of 20 concurrent reservations. No confidential intent or BSC payout was executed.
+
 ## Judge walkthrough · 26 December 2026
 
-Verify signed log rechecks a public NEAR witness checkpoint with 21,920 leaves. The synthetic receipt passes in the test log and fails under the public origin. A separate 20-worker reservation test admitted one request across two grants. No confidential intent or BSC payout was executed.
+**Verify signed log** checks two captured NEAR Intents witness signatures and confirms that the tree at 22,144 leaves retains the 21,920-leaf prefix. The synthetic receipt passes in the test log and fails under the public origin. A separate 20-worker reservation test admitted one request across two grants. No confidential intent or BSC payout was executed.
 
 [Open the interactive check](https://one-invoice-two-grants-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-invoice-two-grants-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -39,7 +43,7 @@ The verifier starts twenty threads with two synthetic grants on a temporary SQLi
 
 The [separate public check](evidence/witness-boundary.md) used the official SDK to verify a fresh witness response. The observed tree contained 20,955 leaves. Hashes from two public tiles yielded the same tree root. The test receipt was rejected under the real origin before a tile request. This demonstrates the separation of the local proof and the hosted log. It cannot establish a payout.
 
-- `npm run verify:records` checks stored summaries and repeats the SDK receipt isolation test offline. It runs as part of `verify:case`. The recorded summaries omit the full witness response.
+- `npm run verify:records` checks stored summaries and repeats the SDK receipt isolation test offline. It runs as part of `verify:case`. The earlier summaries omit the full response. The two later browser captures retain public witness envelopes and hash tiles.
 - `npm run verify:public` verifies a fresh witness response and reads public catalog and hash tiles. It needs no credentials, invokes no payment operation and leaves the repository unchanged. A new tree size is expected as the log grows.
 
 [Recorded witness and controls](evidence/public-witness.json) · [Read-only script](scripts/witness.mjs) · [Earlier observation](evidence/witness-initial.json)
@@ -71,4 +75,12 @@ Select **Verify signed log**. This runs locally on each click. The browser check
 The same click runs the official SDK on a synthetic receipt under two trust settings. Only its two-leaf training log accepts it. The public origin rejects the receipt before any tile request. A changed reference also fails locally. The recipient key is temporary and local. This does not establish hosted execution, BSC delivery or a genuine recipient's acknowledgment.
 
 - Run `node --test tests/witness.test.ts` for offline controls including changed headers and incomplete tiles.
-- Run `node scripts/sample.ts` for new anonymous reads. It requests a fresh official SDK witness and a second nonce-bound envelope in parallel, requires identical heads and verifies the public tiles. An advancing head can require another attempt. The browser reads [the retained snapshot](evidence/signed-head.json) and sends no invoice or grant to a service. Only an explicit `--record` replaces this sample.
+- Run `node scripts/sample.ts` for new anonymous reads. It requests a fresh official SDK witness and a second nonce-bound envelope in parallel, requires identical heads and verifies the public tiles. An advancing head can require another attempt. The browser reads [the earlier snapshot](evidence/signed-head.json) and [the extension](evidence/extension.json) and sends no invoice or grant to a service. Keep the earlier snapshot intact when checking its extension. The capture flags replace local evidence.
+
+### Did the public log keep its earlier prefix?
+
+**Verify signed log** now verifies two captured NEAR Intents witness signatures and reconstructs both log roots, including the 224 new leaves between 21,920 and 22,144. On 26 December 2026, SDK 0.9.8 checked the newer nonce-bound head during collection. The browser verifies Ed25519 again from the saved responses, using the public key pinned in the source. A saved nonce binds that capture only.
+
+The earlier head ended 160 leaves into tile 85. The browser hashes all 256 entries in the subsequently completed tile, matches the result to the larger tree, then rebuilds the earlier root from its first 160 entries and the first 85 complete subtrees of the larger tree. Changing byte zero of the **next** leaf must fail even though the earlier prefix is unchanged. This checks consistency between the two observations only. It cannot exclude a different view served to another party.
+
+The SDK keeps the synthetic receipt isolated from the public origin. No withdrawal, sponsorship or hosted grant is demonstrated. Run `npm run verify:case` offline or `node scripts/sample.ts --extension` to compare the original signed head with a new public read. The latter uses no account and leaves the saved sample untouched. Public infrastructure includes [the witness](https://api.agentsonintents.com/tee/witness) and [the bridge tile](https://log.agentsonintents.com/tile/0/085).

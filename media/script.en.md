@@ -28,11 +28,11 @@
 
 00:01:08  Only one reservation survived, even after the simulated interruption.
 
-00:01:13  Here is a separate signed checkpoint from the public witness.
+00:01:13  Two signed checkpoints show how the public log grew.
 
-00:01:19  We checked twenty-one thousand nine hundred and twenty leaves.
+00:01:18  We check the shared history. One altered hash breaks the match.
 
-00:01:24  The test receipt only passes in our local log.
+00:01:23  The public rules still reject our synthetic receipt. No funds moved.
 
 00:01:30  Now change only the reference that the recipient expects.
 

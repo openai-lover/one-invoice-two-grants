@@ -15,7 +15,7 @@
   "duration": 135,
   "frameCount": 4050,
   "frameRate": "30/1",
-  "sizeBytes": 5567586,
+  "sizeBytes": 5626274,
   "video": "h264",
   "pixelFormat": "yuv420p",
   "resolution": [
@@ -25,7 +25,7 @@
   "audio": {
     "codec": "aac",
     "duration": "135.000000",
-    "peak": "-8.5 dB",
+    "peak": "-9.0 dB",
     "silentIntervals": [
       "silence_start: 33.3543",
       "silence_end: 35.4825 | silence_duration: 2.12821",
@@ -33,10 +33,8 @@
       "silence_end: 46.5148 | silence_duration: 2.09308",
       "silence_start: 56.33",
       "silence_end: 57.347 | silence_duration: 1.01698",
-      "silence_start: 73.5208",
-      "silence_end: 74.6677 | silence_duration: 1.14692",
-      "silence_start: 89.3603",
-      "silence_end: 92.7252 | silence_duration: 3.3649",
+      "silence_start: 89.4149",
+      "silence_end: 92.7252 | silence_duration: 3.31035",
       "silence_start: 96.4445",
       "silence_end: 99.5058 | silence_duration: 3.06131",
       "silence_start: 103.506",
@@ -48,7 +46,9 @@
   "reviewFrames": [
     "review/002s.jpg",
     "review/070s.jpg",
+    "review/076s.jpg",
     "review/081s.jpg",
+    "review/087s.jpg",
     "review/094s.jpg",
     "review/134s.jpg"
   ],

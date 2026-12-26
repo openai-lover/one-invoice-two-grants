@@ -15,3 +15,23 @@ test('independent witness checks fail closed on a changed signature, nonce, hash
   await assert.rejects(inspect({...sample,...changed}))
  }
 })
+
+import {extend,auditExtension} from '../src/recipient/witness.ts'
+import extension from '../evidence/extension.json' with {type:'json'}
+test('two signed heads agree across a partially filled 256-leaf boundary',async()=>{
+ const r=await auditExtension(sample,extension.sample,extension.bridge)
+ assert.deepEqual([r.from,r.to,r.added,r.partial,r.changedRejected],[21920,22144,224,160,true])
+ assert.equal(r.receiptTest.publicOrigin,'rejected')
+ assert.equal(r.receiptTest.tileCalls,0)
+})
+test('hashes on both sides of the earlier boundary and head ordering matter',async()=>{
+ const {sample:newer,bridge}=extension
+ for(const offset of [0,159,160,255]){
+  const data=Buffer.from(bridge,'base64')
+  data[32*offset]^=1
+  await assert.rejects(extend(sample,newer,data.toString('base64')),/Bridge hash mismatch/)
+ }
+ await assert.rejects(extend(newer,sample,bridge),/Expected a new complete tile/)
+ await assert.rejects(extend(sample,sample,bridge),/Expected a new complete tile/)
+ await assert.rejects(extend(sample,newer,bridge.slice(4)),/Incomplete public hashes/)
+})

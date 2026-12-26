@@ -60,3 +60,32 @@ export async function compare(sample:Sample){
   return {size:Number(trusted.size),signedTest:local.signed,wrongReference:wrong.status,
     publicOrigin:external.status, tileCalls}
 }
+
+// Prove that the earlier partial row is part of the next completed row.
+// A signed pair alone would not rule out inconsistent public histories.
+export async function extend(earlier:Sample,later:Sample,bridge:string){
+  const [oldHead,newHead]=await Promise.all([inspect(earlier),inspect(later)])
+  const from=Number(oldHead.size), to=Number(newHead.size)
+  const boundary=Math.floor(from/256), partial=from%256
+  if(!partial||Math.floor(to/256)<=boundary||earlier.nonce===later.nonce)throw Error('Expected a new complete tile')
+  const full=hashes(later.upper,Math.floor(to/256))
+  const leaves=hashes(bridge,256)
+  const edge=await combine(leaves)
+  if(!edge.every((v,i)=>v===full[boundary][i]))throw Error('Bridge hash mismatch')
+  const prefix=await combine([...full.slice(0,boundary),await combine(leaves.slice(0,partial))])
+  if(!prefix.every((v,i)=>v===oldHead.root[i]))throw Error('Inconsistent history')
+  return {from,to,added:to-from,partial}
+}
+
+// The negative control changes a byte just beyond the earlier partial row.
+// A verifier checking only the earlier prefix would miss that change.
+export async function auditExtension(previous:Sample,current:Sample,bridge:string){
+  const [growth,receiptTest]=await Promise.all([extend(previous,current,bridge),compare(current)])
+  const changed=decode(bridge)
+  changed[growth.partial*32]^=1
+  let changedRejected=false
+  try{await extend(previous,current,btoa(String.fromCharCode(...changed)))}
+  catch(error){if(error instanceof Error&&error.message==='Bridge hash mismatch')changedRejected=true;else throw error}
+  if(!changedRejected||receiptTest.size!==growth.to)throw Error('Inconsistent extension controls')
+  return {...growth,changedRejected,receiptTest}
+}

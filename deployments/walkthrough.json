@@ -1,25 +1,25 @@
 {
-  "previousRevision": "2578714a1ba9d3daaa31321f027fe7e49b802971",
+  "previousRevision": "c261ce94c61ed129770ec32b4add8a8569da4500",
   "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 17,
+  "tests": 19,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "7bb665a948e276c1968f0bcc6cf4eaf535e63ba7cb04a4c34591cb3ad8aab3ff",
-    "media/pitch.mp4": "1127e08df3c002f9e45aab3a26c8dba0cab6965f4d38172b133d59e78a021db0",
-    "media/captions.en.srt": "f6d71d7cbcc35d287d957347ab9b255336a04798a544aa505c0f4981755651b1",
-    "media/thumbnail.png": "36d4267a2f95ade79790d3462a3e2582d8dd0bb3781788e144304b98ab071539"
+    "deployments/web.tar.gz": "d9fa6303c9d0ccac35a839f7bfe334c4023239a4d4f10dc8791806ce6b4d46cd",
+    "media/pitch.mp4": "01086065343f67dc8e0715282038dcbc44443a986ff992b9248a5f64ea48f418",
+    "media/captions.en.srt": "092356576a13589442c7d29a631fa14987f074cf02ef7fdb12a2632ae0a7d439",
+    "media/thumbnail.png": "f4b605c8b43096ce0718c68914bac0c5c92f4f6e44fe70d06e00251a96415826"
   },
   "assets": {
-    "assets/index-ANE7rOp2.js": "9cdb66ce0594619d85efba466ddda8b241acd9f288f307cf204e394e386ff867",
     "assets/index-DHqWCgGI.css": "1a0191a13dc275f163240a988f5cdaa801c0a234bc8cd696576a89f116f488da",
-    "index.html": "5b376e8837d3f7bcbb5874cb9bef98d29cf2670d11347970287078c25b05be99"
+    "assets/index-DxxymE3G.js": "828da204b314f77da8efc896957e7c00464af613297ac023900e9a0cf05d715b",
+    "index.html": "2fafa83ce8c93708bb5ceac66560f9910b95f89508ff0dde0ba97b5448c08dad"
   },
   "duration": 135,
   "verification": {
-    "start": 72.7,
+    "start": 72.75,
     "end": 90,
-    "measuredClickMs": 158,
-    "text": "21,920 leaves matched · Test receipt accepted locally, rejected under public origin.",
+    "measuredClickMs": 86,
+    "text": "21,920 → 22,144 · Prefix intact · Edited tile rejected · Test receipt rejected by public log rules.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   }

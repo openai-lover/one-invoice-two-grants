@@ -7,10 +7,10 @@
   "duration": 135,
   "sourceFrames": 271,
   "verification": {
-    "start": 72.7,
+    "start": 72.75,
     "end": 90,
-    "measuredClickMs": 158,
-    "text": "21,920 leaves matched · Test receipt accepted locally, rejected under public origin.",
+    "measuredClickMs": 86,
+    "text": "21,920 → 22,144 · Prefix intact · Edited tile rejected · Test receipt rejected by public log rules.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },

@@ -57,7 +57,8 @@ Promise.all([demo(),demo(true)]).then(([a,b])=>{
  render(lastIndex,lastFault)
 }).catch(()=>{checked=false;render(lastIndex,lastFault)})
 
-import {compare} from './recipient/witness.ts'
+import {auditExtension} from './recipient/witness.ts'
+import extension from '../evidence/extension.json'
 import sample from '../evidence/signed-head.json'
 const verify=document.querySelector<HTMLButtonElement>('[data-verify-now]')!
 const decision=elem('[data-verify-result]')
@@ -65,11 +66,15 @@ verify.onclick=async()=>{
  verify.disabled=true
  decision.textContent=''
  decision.removeAttribute('data-error')
+ decision.dataset.state='checking'
  try {
-  const report=await compare(sample)
-  decision.textContent=report.size.toLocaleString('en-US')+' leaves matched · Test receipt accepted locally, rejected under public origin.'
+  const report=await auditExtension(sample,extension.sample,extension.bridge)
+  const format=(n:number)=>n.toLocaleString('en-US')
+  decision.textContent=format(report.from)+' → '+format(report.to)+' · Prefix intact · Edited tile rejected · Test receipt rejected by public log rules.'
+  decision.dataset.state='measured'
  } catch {
   decision.setAttribute('data-error','')
+  decision.dataset.state='inconclusive'
   decision.textContent='Check incomplete. No withdrawal was verified.'
  } finally {verify.disabled=false}
 }
